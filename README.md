@@ -38,7 +38,7 @@
 ### 步骤 1：安装油猴脚本管理器 (Tampermonkey)
 如果你的浏览器尚未安装此扩展，请根据你的浏览器类型前往扩展商店安装：
 - [Tampermonkey for Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-- [Tampermonkey for Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepfdndgfncdmhd)
+- [Tampermonkey for Edge](https://microsoftedge.microsoft.com/addons/detail/篡改猴/iikmkjmpaadaobahmlepfdndgfncdmhd)
 - [Tampermonkey for Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/tampermonkey/)
 
 ### 步骤 2：安装本脚本
